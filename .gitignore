@@ -1,0 +1,12 @@
+# Fichiers locaux, jamais publiés sur le site
+backups/
+scratch/
+next-3d-portfolio/
+Compte_Rendu_*/
+*.docx
+index1.html
+index-v3.html
+assets/v3/
+node_modules/
+.DS_Store
+Thumbs.db
