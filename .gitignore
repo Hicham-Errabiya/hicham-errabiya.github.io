@@ -4,3 +4,5 @@ Thumbs.db
 desktop.ini
 node_modules/
 publier.bat
+*.docx
+Compte_Rendu_*

@@ -39,7 +39,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css?v=20261219b">
   <script src="assets/js/three.min.js" defer></script>
-  <script src="assets/js/content.js?v=20261224" defer></script>
+  <script src="assets/js/content.js?v=20261224b" defer></script>
   <script src="assets/js/visuals-translations.js" defer></script>
   <script src="assets/js/refinements-translations.js" defer></script>
   <script src="assets/js/script.js?v=20261219" defer></script>
@@ -495,14 +495,17 @@
         </div>
 
         <form id="contact-form" class="contact-form" style="margin-top:28px;">
-          <h3 data-i18n="contactFormTitle">Envoyer un message direct</h3>
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
+            <h3 data-i18n="contactFormTitle" style="margin:0;">Envoyer un message</h3>
+            <span data-i18n="formAutoBadge" style="font-family:var(--mono);font-size:11px;letter-spacing:0.05em;text-transform:uppercase;padding:3px 10px;border-radius:999px;border:1px solid rgba(56,189,248,0.45);background:rgba(56,189,248,0.12);color:#38BDF8;">Envoi automatique</span>
+          </div>
           <label><span data-i18n="formName">Nom</span><input name="name" autocomplete="name" required maxlength="120"></label>
           <label><span data-i18n="formEmail">Email</span><input name="email" type="email" autocomplete="email" required maxlength="254"></label>
           <label><span data-i18n="formSubject">Sujet</span><input name="subject" required maxlength="160"></label>
           <label><span data-i18n="formMessage">Message</span><textarea name="message" rows="3" required maxlength="4000"></textarea></label>
           <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none;">
           <button class="button button-light" type="submit" data-i18n="formSend">Envoyer le message</button>
-          <p class="form-privacy" data-i18n="formPrivacy">Votre message est envoyé directement et en toute sécurité à Hicham.</p>
+          <p class="form-privacy" data-i18n="formPrivacy">Envoi automatique : votre message est transmis directement par e-mail, sans ouvrir votre messagerie.</p>
           <p id="contact-status" role="status" aria-live="polite"></p>
         </form>
       </div>
